@@ -1,0 +1,1 @@
+{"barajas":[{"loteria":"loteria8.txt","isActive":true,"name":"Loteria Cheems by srjorgeromero","fijo":true},{"loteria":"loteria9.txt","isActive":true,"name":"Loteria Cartoon","fijo":true},{"loteria":"loteria10.txt","isActive":false,"name":"Loteria by Sofia Morales","fijo":true}],"version":"1c"}
